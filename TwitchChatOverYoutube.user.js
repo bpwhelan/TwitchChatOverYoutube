@@ -1,11 +1,17 @@
 // ==UserScript==
 // @name         Twitch Chat over Youtube
+// @namespace    https://github.com/bpwhelan/TwitchChatOverYoutube
+// @version      1.0.0
+// @description  Replaces YouTube live stream chat with the corresponding Twitch channel chat.
 // @match        https://www.youtube.com/*
 // @run-at       document-end
 // @grant        GM.xmlHttpRequest
 // @grant        GM.getValue
 // @grant        GM.setValue
 // @connect      raw.githubusercontent.com
+// @homepageURL  https://github.com/bpwhelan/TwitchChatOverYoutube
+// @downloadURL  https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/main/TwitchChatOverYoutube.user.js
+// @updateURL    https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/main/TwitchChatOverYoutube.user.js
 // ==/UserScript==
 
 // You must add twitch.tv as a security exception in Firefox Settings -> Privacy and Security -> Cookies and Site Data -> Manage Exceptions

@@ -15,16 +15,20 @@ If you want to add channel maps to the JSON, make a pull request or open an issu
 
 # Installation
 
-Add the script to VioletMonkey/Tampermonkey via the following URL:
+With Violentmonkey or Tampermonkey installed, click the button below to install directly:
+
+[![Install Userscript](https://img.shields.io/badge/Install-Twitch%20Chat%20over%20YouTube-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/main/TwitchChatOverYoutube.user.js)
+
+Or add the script to Violentmonkey/Tampermonkey via the following URL:
 
 ```
-https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/refs/heads/main/script.json
+https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/main/TwitchChatOverYoutube.user.js
 ```
 
 <img width="842" height="309" alt="image" src="https://github.com/user-attachments/assets/6ead14c0-ec54-4fc3-a02d-210fd52e5898" />
 
 
-Alternatively, copy the entire contents of the `script.json` file into a new script.
+Alternatively, copy the entire contents of the `TwitchChatOverYoutube.user.js` file into a new script.
 
 # Usage
 
