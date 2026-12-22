@@ -18,7 +18,7 @@ If you want to add channel maps to the JSON, make a pull request or open an issu
 Add the script to VioletMonkey/Tampermonkey via the following URL:
 
 ```
-https://raw.githubusercontent.com/ColonialDagger/TwitchChatOverYoutube/refs/heads/main/script.json
+https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/refs/heads/main/script.json
 ```
 
 <img width="842" height="309" alt="image" src="https://github.com/user-attachments/assets/6ead14c0-ec54-4fc3-a02d-210fd52e5898" />

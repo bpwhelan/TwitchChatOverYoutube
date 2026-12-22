@@ -34,7 +34,7 @@ let HOTKEY = "F8"; // Hotkey to toggle chats
 
         GM.xmlHttpRequest({
             method: "GET",
-            url: "https://raw.githubusercontent.com/ColonialDagger/TwitchChatOverYoutube/refs/heads/main/channel_map.json",
+            url: "https://raw.githubusercontent.com/bpwhelan/TwitchChatOverYoutube/refs/heads/main/channel_map.json",
             onload: async (response) => {
                 try {
                     CHANNEL_MAP = JSON.parse(response.responseText);
